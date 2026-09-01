@@ -14,7 +14,7 @@
 - 🌱 Specialized in **React, TypeScript, Firebase & Modern Web Architecture**
 - 💡 Built systems that **reduced operational time by 85%**
 - 🚀 Creator of full-stack e-commerce platforms and commercial management systems
-- 📄 Check my portfolio: **[gonzagazzero.dev](#)** _(coming soon)_
+- 📄 Check my portfolio:https://portfolio-gonzalo.netlify.app
 - 📫 Reach me: **gonzagazzero@gmail.com**
 - 📍 Based in **Villa María, Córdoba, Argentina**
 
