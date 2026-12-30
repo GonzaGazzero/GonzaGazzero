@@ -1,161 +1,67 @@
-<h1 align="center">Hi 👋, I'm Gonzalo Andrés Gazzero</h1>
-<h3 align="center">Full-Stack Web Developer from Argentina 🇦🇷</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=4A90E2&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;React+%26+TypeScript+Expert;Firebase+Enthusiast;4%2B+Years+of+Experience" alt="Typing SVG" />
-</p>
-
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
-
-### 👨‍💻 About Me
-
-- 💼 **4+ years** of freelance web development experience
-- 🎓 Studying **University Degree in Programming** at UTN
-- 🌱 Specialized in **React, TypeScript, Firebase & Modern Web Architecture**
-- 💡 Built systems that **reduced operational time by 85%**
-- 🚀 Creator of full-stack e-commerce platforms and commercial management systems
-- 📄 Check my portfolio:https://portfolio-gonzalo.netlify.app
-- 📫 Reach me: **gonzagazzero@gmail.com**
-- 📍 Based in **Villa María, Córdoba, Argentina**
-
-<br>
-
-### 🚀 Featured Projects
-
-```javascript
-const myProjects = {
-  commercialManagementSystem: {
-    description: "Complete system with smart budgeting, PDF generation, real-time analytics",
-    impact: "85% reduction in budgeting time (from 15-20 min to <2 min)",
-    tech: ["React 19", "Firebase", "Firestore", "jsPDF", "Tailwind CSS", "TypeScript"]
-  },
-  ecommerce: {
-    description: "Full-stack e-commerce with WhatsApp integration & real-time sync",
-    features: ["Firebase Auth", "Context API", "Admin panel", "Stock management"],
-    tech: ["React 18", "Vite", "Firebase", "WhatsApp API", "React Router"]
-  },
-  corporateWebsites: {
-    description: "Professional corporate sites with modern design",
-    clients: ["Grupo Thermoglass", "Others"],
-    tech: ["React", "TypeScript", "Responsive Design"]
-  }
-};
-```
-
-<br>
-
-### 🛠️ Tech Stack
-
-#### Frontend
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="45" height="45"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="45" height="45"/>
-  </a>
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg" alt="vite" width="45" height="45"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="45" height="45"/>
-  </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="45" height="45"/>
-  </a>
-</p>
-
-#### Backend & Database
-<p align="left">
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="45" height="45"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/>
-  </a>
-</p>
-
-#### Tools & Others
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="45" height="45"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="45" height="45"/>
-  </a>
-</p>
-
-<br>
-
-### 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gonzalo-andres-gazzero-66389a245/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/gonzagazzero/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:gonzagazzero@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://wa.me/543467435723" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-</p>
-
-<br>
-
-### 🎓 Education
-
-- 🎓 **University Degree in Programming** - National Technological University (UTN-FRC) | 2025 - Present
-- 🎓 **Information Systems Engineering** - National Technological University (UTN-FRC) | 2022 - 2025
-- 🎓 **High School Diploma** - Economics & Administration | 2015 - 2020
-
-<br>
-
-### 📫 Get in Touch
-
-- 💼 Open to **freelance projects** and **full-time opportunities**
-- 🌐 Portfolio: https://portfolio-gonzalo.netlify.app
-- 📧 Email: **gonzagazzero@gmail.com**
-- 📱 Phone: **+54 3467 435723**
-- 📍 Location: **Villa María, Córdoba, Argentina**
-
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GonzaGazzero&label=Profile%20views&color=4a90e2&style=for-the-badge" alt="Profile Views" />
+  <img src="assets/cabecera.svg" width="100%" alt="Gonzalo Gazzero. Técnico Universitario en Programación. Desarrollador full stack.">
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer Wave"/>
+  <a href="https://wa.me/543467404144?text=Hola%20Gonzalo%2C%20vi%20tu%20GitHub."><img src="assets/boton-whatsapp.svg" height="44" alt="Escribime por WhatsApp"></a>
+  <a href="https://portfolio-gonzalo.netlify.app"><img src="assets/boton-portfolio.svg" height="44" alt="Mirá mi portfolio"></a>
+  <a href="https://www.linkedin.com/in/gonzalo-andres-gazzero-66389a245/"><img src="assets/boton-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
----
+Hago sistemas de gestión completos, desde la base de datos hasta la pantalla. Trabajo como freelance desde 2020 y fundé [Kuvo Soluciones Digitales](https://kuvo.com.ar).
 
-<p align="center">
-  <i>"Building digital solutions that make a real impact"</i>
-</p>
+Soy muy exigente con lo que hago: quiero que cada trabajo sea excelente y se destaque.
 
-<p align="center">
-  Made with ❤️ by Gonzalo Gazzero
-</p>
+**Estoy disponible para sumarme a un equipo y para proyectos freelance.**
+
+## Notari, mi producto
+
+<a href="https://notari.ar"><img src="assets/notari.webp" width="100%" alt="Pantalla de trámites de Notari, con el estado, el importe y el saldo de cada uno"></a>
+
+[Notari](https://notari.ar) es un sistema de gestión para escribanías que ya se vende en Argentina. Lo diseñé, lo programé y lo puse en producción.
+
+- Calcula sellos, tasas y aportes según las leyes de cada provincia.
+- Emite factura electrónica conectado a ARCA.
+- Cada estudio tiene su propia base de datos, y todos se actualizan desde un panel.
+
+Está hecho con React, Firebase, Cloud Functions y Node.js. El código es privado y la captura usa datos de ejemplo.
+
+## Otros proyectos
+
+| Proyecto | Qué hace | Con qué |
+| --- | --- | --- |
+| **Sistema para aberturas de aluminio** | Cotiza, muestra cada abertura en 3D y genera la lista de cortes para el taller. | React, Three.js, Firebase, API de Claude |
+| **Plataforma para comercios** | Tienda online, caja, stock y factura electrónica en un solo sistema. | React, Firebase, Mercado Pago |
+| **Bot de WhatsApp con IA** | Atiende las consultas de una farmacia, busca productos y arma el pedido. | Node.js, Express, Gemini |
+| [**MuDi**](https://gonzagazzero.github.io/mudi/) | Prototipo de app municipal para reclamos, turnos y trámites. Entrá y probalo. | React, Tailwind CSS, PWA |
+| [**CuartaPala**](https://github.com/GonzaGazzero/TrabajoFinal) | Mi trabajo final de la carrera: arma partidos de pádel y completa los lugares libres. | Java, Spring Boot, JWT, MySQL |
+
+También hice los sitios de [Grupo Thermoglass](https://grupo-thermoglass.netlify.app) y [Cortinas y Sistemas JyG](https://cortinasjyg.netlify.app).
+
+## Tecnologías
+
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Flutter
+- **Backend:** Node.js, Express, Java, Spring Boot, APIs REST
+- **Datos:** SQL avanzado, MySQL, Firestore, modelado de bases relacionales
+- **Inteligencia artificial:** Claude, Gemini, agentes, lectura de documentos
+- **Integraciones:** ARCA, Mercado Pago, WhatsApp Cloud API
+- **Herramientas:** Git, GitHub, Figma, Jira, Postman, Scrum
+
+## Formación
+
+- **Técnico Universitario en Programación**, recibido. UTN Villa María, 2024 a 2026.
+- **Ingeniería en Sistemas de Información**, estudios cursados. UTN Villa María, 2022 a 2024.
+
+## Hablemos
+
+Contame qué necesitás por [WhatsApp](https://wa.me/543467404144?text=Hola%20Gonzalo%2C%20vi%20tu%20GitHub.) o a [gonzagazzero@gmail.com](mailto:gonzagazzero@gmail.com). Estoy en Monte Buey, Córdoba, Argentina, y también trabajo en remoto.
+
+<details>
+<summary>In English</summary>
+<br>
+
+I'm Gonzalo, a full-stack developer from Argentina. I build complete business management systems, from the database to the interface. I created [Notari](https://notari.ar), a management system for notary offices that is already sold in Argentina.
+
+I'm available for full-time roles and freelance projects. My English is intermediate (B1 to B2). Write to me on [WhatsApp](https://wa.me/543467404144) or at [gonzagazzero@gmail.com](mailto:gonzagazzero@gmail.com).
+
+</details>
