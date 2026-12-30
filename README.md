@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://wa.me/543467404144?text=Hola%20Gonzalo%2C%20vi%20tu%20GitHub."><img src="assets/boton-whatsapp.svg" height="44" alt="Escribime por WhatsApp"></a>
-  <a href="https://portfolio-gonzalo.netlify.app"><img src="assets/boton-portfolio.svg" height="44" alt="Mirá mi portfolio"></a>
+  <a href="https://gonzalo.kuvo.com.ar"><img src="assets/boton-portfolio.svg" height="44" alt="Mirá mi portfolio"></a>
   <a href="https://www.linkedin.com/in/gonzalo-andres-gazzero-66389a245/"><img src="assets/boton-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
